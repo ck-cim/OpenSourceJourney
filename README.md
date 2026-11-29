@@ -39,3 +39,9 @@ I am building my skills through practical exercises and small projects.
 ---
 
 *This is the beginning of my open-source journey. More projects and contributions coming soon!*
+
+## My GitHub Journey
+
+I am learning how to collaborate with developers and contribute to open-source projects
+
+My goal is to become a confident open-source contributor
