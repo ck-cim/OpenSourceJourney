@@ -45,3 +45,17 @@ I am building my skills through practical exercises and small projects.
 I am learning how to collaborate with developers and contribute to open-source projects
 
 My goal is to become a confident open-source contributor
+
+## My First Open-Source Contribution 🎉
+
+**Project:** [First Contributions](https://github.com/firstcontributions/first-contributions)
+
+**My contribution:** Added my GitHub profile to `Contributors.md`.
+
+**Pull Request:** Merged successfully!
+
+This marks my first accepted contribution to an open-source project. I learned how to fork a repository, clone it locally, configure remotes, create a branch, make changes, commit, push, and submit a Pull Request.
+
+**GitHub:** [@ck-cim](https://github.com/ck-cim)
+
+I'm looking forward to making more contributions and growing as a developer!
